@@ -27,14 +27,14 @@ To deploy the web app:
 
    > gradle cleanOutput build
 
-1. Move the zip file within *build* to another directory
-
 1. In the project directory, run:
 
    > git checkout gh-pages
 
-1. Delete everything except .git and .gitignore
+1. Delete everything except .git and build
 
-1. Extract the zip file and copy its entries into the project directory
+1. Extract the zip file and move its entries into the project directory
+
+1. Delete the *build* directory
 
 1. Commit and push gh-pages
