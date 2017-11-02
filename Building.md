@@ -31,7 +31,7 @@ To deploy the web app:
 
    > git checkout gh-pages
 
-1. Delete everything except .git and build
+1. Delete everything except *.git* and *build*
 
 1. Extract the zip file and move its entries into the project directory
 
