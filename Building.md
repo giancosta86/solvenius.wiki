@@ -1,8 +1,6 @@
 ## Introduction
 
-Solvenius now supports a semi-automatic build process via Gradle.
-
-To build the web app:
+To compile the web application, just run:
 
 > gradle build
 
@@ -21,20 +19,6 @@ To build the web app:
 
 ## Deploying the web app
 
-To deploy the web app:
+To deploy the web app, just push its *master* branch.
 
-1. Ensure you run:
-
-   > gradle cleanOutput build
-
-1. In the project directory, run:
-
-   > git checkout gh-pages
-
-1. Delete everything except *.git* and *build*
-
-1. Extract the zip file and move its entries into the project directory
-
-1. Delete the *build* directory
-
-1. Commit and push gh-pages
+As an interesting side-effect, the *build* directory contains a zip file providing just the minimal set of files for the web app - which can be copied, for example, into the **assets** directory of the Android app.
