@@ -6,19 +6,20 @@ To compile the web application, just run:
 
 ## Tasks
 
-* **cleanOutput**: deletes both *app.js* and the *build* subdirectory, without removing the Elm-related files downloaded into *elm-stuff*
+* **cleanOutput**: deletes compilation products (including *app.js*, the *build* subdirectory and the project-related output under the *elm-stuff* directory).
 
-* **clean**: removes every non-source artifact
+* **clean**: removes every non-source artifact - including files downloaded by Elm and stored in *elm-stuff*
 
 * **compileElm**: compiles the Elm source files into *app.js*
 
-* **buildWebArchive**: builds the zip file containing all the web app files
+* **buildWebArchive**: builds a zip file containing all the web app files
 
 * **build**: now just depends on **buildWebArchive**, but it's a short and standard name
+
+* **deployToAndroidProject**: deletes the *solvenius* asset directory in the Android project, then copies in it all the web app files. It assumes the Android project is in the *Solvenius-android* sibling project directory.
 
 
 ## Deploying the web app
 
 To deploy the web app, just push its *master* branch.
 
-As an interesting side-effect, the *build* directory contains a zip file providing just the minimal set of files for the web app - which can be copied, for example, into the **assets** directory of the Android app.
